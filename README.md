@@ -35,3 +35,7 @@ The browser and untrusted client scripts must not use this Node-only bot credent
 - `package-lock.json`: exact TypeScript and immutable public SDK Git revision
 
 Update the SDK intentionally by reviewing its new immutable commit and regenerating the lockfile. No npm publication, automatic deployment or live chat transmission is configured here.
+
+## License
+
+This starter is released under the [MIT License](LICENSE).
