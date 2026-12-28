@@ -6,7 +6,7 @@ Create your own repository with **Use this template** or **Fork**. Clone that re
 
 ## Run locally
 
-Requires Node.js 22+ (npm and Git in PATH).
+Requires Node.js 22+, npm and Git (for cloning). The [public SDK](https://www.npmjs.com/package/@sharpichka/sdk) is pinned to version `0.1.0` in the npm lockfile; no GitHub credentials or SDK source builds are required.
 
 ```sh
 npm ci
@@ -32,9 +32,9 @@ The browser and untrusted client scripts must not use this Node-only bot credent
 - `scripts/demo.mjs`: local demo
 - `scripts/assignments.mjs`: explicit live, read-only assignments summary
 - `tests/bot.test.mjs`: mock transport and assignment boundary tests
-- `package-lock.json`: exact TypeScript and immutable public SDK Git revision
+- `package-lock.json`: exact TypeScript and exact public npm SDK version and registry integrity
 
-Update the SDK intentionally by reviewing its new immutable commit and regenerating the lockfile. No npm publication, automatic deployment or live chat transmission is configured here.
+Update the SDK intentionally after reviewing the new release; pin an exact npm version and regenerate the lockfile. No npm publication, automatic deployment or live chat transmission is configured here.
 
 ## License
 

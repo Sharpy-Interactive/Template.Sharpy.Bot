@@ -13,7 +13,7 @@
     "assignments": "npm run build && node scripts/assignments.mjs"
   },
   "dependencies": {
-    "@sharpichka/sdk": "git+https://github.com/Sharpy-Interactive/App.Sharpy.SDK.git#88ead15b13f32dc522c5685cd6a34d16c7a7c9ea"
+    "@sharpichka/sdk": "0.1.0"
   },
   "devDependencies": {
     "typescript": "5.9.3"
