@@ -6,7 +6,7 @@
 
 ## Локальный запуск
 
-Нужны Node.js 22+, npm и Git (для клонирования). Версия [публичного SDK](https://www.npmjs.com/package/@sharpichka/sdk) `0.3.0` закреплена в npm lock-файле; доступ к GitHub и сборка исходников SDK не нужны.
+Нужны Node.js 22+, npm и Git (для клонирования). Версия [публичного SDK](https://www.npmjs.com/package/@sharpichka/sdk) `0.5.0` закреплена в npm lock-файле; доступ к GitHub и сборка исходников SDK не нужны.
 
 ```sh
 npm ci
