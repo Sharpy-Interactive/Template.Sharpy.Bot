@@ -13,7 +13,7 @@
     "assignments": "npm run build && node scripts/assignments.mjs"
   },
   "dependencies": {
-    "@sharpichka/sdk": "0.8.0"
+    "@sharpichka/sdk": "0.9.0"
   },
   "devDependencies": {
     "typescript": "5.9.3"
