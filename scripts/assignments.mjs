@@ -1,4 +1,4 @@
-import { sharpy } from '@sharpichka/sdk/bot';
+import botSdk from '@sharpichka/sdk/bot';
 import { assignmentSummary } from '../dist/bot.js';
 
 const botId = process.env.SHARPY_BOT_ID;
@@ -8,7 +8,7 @@ if (!botId || !credential) {
   process.exitCode = 1;
 } else {
   try {
-    const bot = sharpy.bot.connect({ botId, credential });
+    const bot = botSdk.connect({ botId, credential });
     // This command only requests the assignments summary. It never sets
     // presence, connects to a chat service or sends a chat message.
     console.log(await assignmentSummary(bot));

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { sharpy } from '@sharpichka/sdk/bot';
+import botSdk from '@sharpichka/sdk/bot';
 import { assignmentSummary, publishPresence, runDemo } from '../dist/bot.js';
 
 test('safe default demo uses real SDK assignments and presence against local mock only', async () => {
@@ -13,7 +13,7 @@ test('safe default demo uses real SDK assignments and presence against local moc
 
 test('out-of-assignment channels are refused before presence write', async () => {
   let writes = 0;
-  const bot = sharpy.bot.connect({
+  const bot = botSdk.connect({
     botId: 'demo-bot', credential: 'sharpybot_' + '0'.repeat(64),
     fetch: async (_url, init) => {
       if (init?.method !== 'GET') writes += 1;
@@ -25,7 +25,7 @@ test('out-of-assignment channels are refused before presence write', async () =>
 });
 
 test('assignment response is summarized without exposing private channel configuration', async () => {
-  const bot = sharpy.bot.connect({
+  const bot = botSdk.connect({
     botId: 'demo-bot', credential: 'sharpybot_' + '0'.repeat(64),
     fetch: async () => Response.json({
       botId: 'demo-bot', pollAfterMs: 30000,

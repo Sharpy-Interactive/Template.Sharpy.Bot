@@ -1,6 +1,6 @@
-import { sharpy } from '@sharpichka/sdk/bot';
+import botSdk from '@sharpichka/sdk/bot';
 
-type BotClient = ReturnType<typeof sharpy.bot.connect>;
+type BotClient = ReturnType<typeof botSdk.connect>;
 
 /** Only your own, independently confirmed provider connections may be reported.
  * Call this from your provider adapter after it establishes/terminates sessions.
@@ -40,7 +40,7 @@ export async function runDemo(): Promise<{ assignments: number; presence: number
     }
     throw new Error('unexpected_demo_request');
   };
-  const bot = sharpy.bot.connect({
+  const bot = botSdk.connect({
     botId: 'demo-bot',
     credential: 'sharpybot_' + '0'.repeat(64), // deliberately fake; only the mock receives it
     fetch: mockFetch,

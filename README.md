@@ -6,7 +6,7 @@ Create your own repository with **Use this template** or **Fork**. Clone that re
 
 ## Run locally
 
-Requires Node.js 22+, npm and Git (for cloning). The [public SDK](https://www.npmjs.com/package/@sharpichka/sdk) is pinned to version `0.6.0` in the npm lockfile; no GitHub credentials or SDK source builds are required.
+Requires Node.js 22+, npm and Git (for cloning). The [public SDK](https://www.npmjs.com/package/@sharpichka/sdk) is pinned to version `0.7.0` in the npm lockfile; no GitHub credentials or SDK source builds are required.
 
 ```sh
 npm ci
@@ -14,7 +14,7 @@ npm test
 npm run demo
 ```
 
-The demo uses the actual `sharpy.bot.connect()` SDK, calls assignments and presence against an in-memory fake transport, and prints a small result. It needs no credentials, makes no external network requests, and cannot send a chat message. Example output: one assignment, one reported presence, three mock requests.
+The demo uses the actual `botSdk.connect()` (default import from `@sharpichka/sdk/bot`) SDK, calls assignments and presence against an in-memory fake transport, and prints a small result. It needs no credentials, makes no external network requests, and cannot send a chat message. Example output: one assignment, one reported presence, three mock requests.
 
 ## Integrate a real bot
 
