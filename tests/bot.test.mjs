@@ -34,3 +34,14 @@ test('assignment response is summarized without exposing private channel configu
   });
   assert.deepEqual(await assignmentSummary(bot), { count: 1, pollAfterMs: 30000 });
 });
+
+test('npm dependency and lockfile pin published SDK 0.8.0', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const pkg=JSON.parse(await readFile(new URL('../package.json',import.meta.url),'utf8'));
+  const lock=JSON.parse(await readFile(new URL('../package-lock.json',import.meta.url),'utf8'));
+  const sdk=lock.packages['node_modules/@sharpichka/sdk'];
+  assert.equal(pkg.dependencies['@sharpichka/sdk'],'0.8.0');
+  assert.equal(sdk.version,'0.8.0');
+  assert.equal(sdk.resolved,'https://registry.npmjs.org/@sharpichka/sdk/-/sdk-0.8.0.tgz');
+  assert.equal(sdk.integrity,'sha512-1zSW754uy4mzhejYESIFDAu+5o/a9N0BPbXiBqLJYmLJXhbCcOy7puxmIWoBpjhLO2aVt5kpn9/HPQeeCUogmw==');
+});
