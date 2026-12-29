@@ -6,7 +6,7 @@ Create your own repository with **Use this template** or **Fork**. Clone that re
 
 ## Run locally
 
-Requires Node.js 22+, npm and Git (for cloning). The [public SDK](https://www.npmjs.com/package/@sharpichka/sdk) is pinned to version `0.1.0` in the npm lockfile; no GitHub credentials or SDK source builds are required.
+Requires Node.js 22+, npm and Git (for cloning). The [public SDK](https://www.npmjs.com/package/@sharpichka/sdk) is pinned to version `0.3.0` in the npm lockfile; no GitHub credentials or SDK source builds are required.
 
 ```sh
 npm ci
